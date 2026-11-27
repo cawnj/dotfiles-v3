@@ -1,4 +1,5 @@
 nerdfont: true
+theme: teal-drift
 
 agent: claude
 
@@ -7,8 +8,6 @@ status_format: false
 
 panes:
   - command: <agent>
-  - split: horizontal
-    focus: true
 
 post_create:
   # Point this worktree's docs/superpowers at the shared Obsidian vault store (flat, all repos).
