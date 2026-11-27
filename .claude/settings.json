@@ -7,9 +7,9 @@
       "Bash(gh run list:*)",
       "Bash(gh run rerun:*)",
       "Bash(gh run view:*)",
-      "Bash(workmux send:*)",
       "Bash(git add:*)",
-      "Bash(git commit:*)"
+      "Bash(git commit:*)",
+      "Bash(workmux send:*)"
     ],
     "deny": [
       "Bash(aws*)",
@@ -108,7 +108,10 @@
     "superpowers@claude-plugins-official": false,
     "vanta-mcp-plugin@claude-plugins-official": false,
     "ponytail@ponytail": true,
-    "i-have-adhd@i-have-adhd": true
+    "i-have-adhd@i-have-adhd": true,
+    "cc-plugin-you-should-know@builtin": true,
+    "posthog@posthog": false,
+    "tix@plateng": true
   },
   "extraKnownMarketplaces": {
     "claude-plugins-official": {
@@ -134,6 +137,18 @@
         "source": "github",
         "repo": "ayghri/i-have-adhd"
       }
+    },
+    "posthog": {
+      "source": {
+        "source": "github",
+        "repo": "PostHog/ai-plugin"
+      }
+    },
+    "plateng": {
+      "source": {
+        "source": "github",
+        "repo": "boostlingo/plateng"
+      }
     }
   },
   "sandbox": {
@@ -148,7 +163,7 @@
   },
   "feedbackDrafts": "off",
   "effortLevel": "medium",
-  "autoCompactWindow": 200000,
+  "autoCompactWindow": 300000,
   "tui": "fullscreen",
   "skipDangerousModePermissionPrompt": true,
   "theme": "dark-daltonized",
