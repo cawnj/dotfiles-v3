@@ -38,6 +38,8 @@ path=(
 	/usr/local/share/dotnet(N/)
 	$HOMEBREW_PREFIX/opt/libpq/bin(N/)
 	$HOMEBREW_PREFIX/opt/mysql-client/bin(N/)
+	$HOMEBREW_PREFIX/opt/ruby/bin(N/)
+	$HOMEBREW_PREFIX/lib/ruby/gems/*/bin(N/)
 	$HOMEBREW_PREFIX/opt/*/libexec/gnubin(N/)
 	$HOMEBREW_PREFIX/{bin,sbin}(N/)
 	/usr/local/bin(N/)
